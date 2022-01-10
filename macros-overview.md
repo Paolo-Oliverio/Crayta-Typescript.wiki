@@ -15,7 +15,7 @@ TODO as many of the actually installed macros will be removed and should be inst
 To use a macro in the Crayta-Typescript/Macros you should first include it.
 You can use the shortcut "#/" as an alias for the Crayta-Typescript/Macros directory in your includes.
 
-As an example [calculate-macro](../../blob/main/Macros/calculate.macro.js) is used like normal a function call declared in its supporting [.d.ts file](../../blob/main/Macros/calculate.macro.d.ts)
+As an example [calculate-macro](../../blob/main/Macros/calculate.macro.js) is used like a normal function call declared in its supporting [.d.ts file](../../blob/main/Macros/calculate.macro.d.ts)
 ```typescript
 include calculate from "#/calculate.macro"
 let c = calculate(100 + 100)
