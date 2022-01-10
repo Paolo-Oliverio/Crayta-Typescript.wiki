@@ -5,7 +5,7 @@
 * [[Visual Studio Code Tasks|vscode tasks]]
 * [[Principal types to know|main types]]
 * [[Write code faster with Crayta-Ts Snippets|code snippets]]
-* [Macros overview|macros overview]]
+* [[Macros overview|macros overview]]
 * [[Preprocessor overview|preprocessor overview]]
 
 ## How to
