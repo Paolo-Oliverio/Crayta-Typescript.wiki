@@ -15,7 +15,8 @@
 * Use it in your games
 * Port your lua packages to ts or write a types declaration file for them
 * Make pull requests
-* Open a issues for bug, new features and any piece of missing documentation.
+* Open a [issues](https://github.com/Paolo-Oliverio/Crayta-Typescript/issues) for bug, new features and any piece of missing documentation.
+* Pm me on discord I'm Gamely on Crayta discord
 
 ## Known issues in Crayta Typescript.
 ### Lua output
