@@ -20,7 +20,7 @@ As an example [calculate-macro](../../blob/main/Macros/calculate.macro.js) is us
 include calculate from "#/calculate.macro"
 let c = calculate(100 + 100)
 ```
-get converted as 
+get converted in lua to 
 ```lua
 local c = 200
 ```
