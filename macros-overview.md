@@ -6,7 +6,8 @@ Main Macros system is based on [[babel-plugin-macros|https://github.com/kentcdod
 
 Crayta-Typescript comes with few example macros to develop your own macros like [calculate-macro](../blob/main/Macros/calculate.macro.js)
 
-### Preinstalled external macros (TODO as many of the actually installed macros will be removed and should be installed on user demand)
+### Preinstalled external macros 
+TODO as many of the actually installed macros will be removed and should be installed on user demand
 
 ### How to use macros
 To use a macro in the Crayta-Typescript/Macros you should first include it.
