@@ -1,4 +1,4 @@
-# Preprocessing files.
+## Preprocessing files.
 
 Preprocessor is based on [[preprocess|https://github.com/jsoverson/preprocess ]] and is supported both on lua and widget workflows.
 
