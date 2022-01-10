@@ -6,6 +6,7 @@
 * [[Principal types to know|main types]]
 * [[Write code faster with Crayta-Ts Snippets|code snippets]]
 * [[Quick macros overview|using macros]]
+* [[Preprocessor overview|preprocessor]]
 
 ## How to
 * [[Widgets: Embed/Inline .js and .css files in html|html embedding]]
