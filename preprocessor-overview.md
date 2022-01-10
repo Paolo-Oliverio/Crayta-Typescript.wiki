@@ -1,9 +1,10 @@
-## Preprocessing files.
+### Description.
 
 Preprocessor is based on [[preprocess|https://github.com/jsoverson/preprocess ]] and is supported both on lua and widget workflows.
 
 Syntax is comment based so you need to add directives inside comments in your .ts and .html files.
 
+### Settings.
 The contex where you can define vars and functions for preprocessor to use needs to be set in yourproject/gulpfile.ts/settings.ts.
 If you start your project from a template like [Crayta-Typescript/Templates/BasicTemplate](../tree/main/Templates/BasicTemplate) you get a basic [settings.ts](../tree/main/Templates/BasicTemplate/gulpfile.ts/settings.ts)
 
